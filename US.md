@@ -7,15 +7,17 @@ Click on ship pulls up a small pull up with cards/actions/charges/force for that
 
 Landing page and drag and drop asteroids/ships/enemy ships. toggle into and out of standard multi-phase system. (auto detect initiative when toggled into standard)
 
-Stage engagements - top down, drag and drop, add friendly/enemy baseplates. Actions, movement. Sandbox environment. Give the computer. Menu to select asteroid number, ships, enemy ships.
+Stage engagements - top down, drag and drop, add friendly/enemy baseplates. Actions, movement. Sandbox environment.
 
 Flip a switch for range rulers/requirements.
 
 keybind/undo button
 
 current events sidebar for actionable content (toggle showing everything happening or only display the currently actionable ship)
+send challenge system, determine points, points to win, custom 2v2 game mode. Other player must accept challenge then game starts.
 
 ## (PLACEMENT)(ONLY HAPPENS ONCE)
+range restrictions automated
 
 ## (PLANNING)
 auto generated enemy moves/actions that can be adjusted/replaced (based off of number of enemy ships)
@@ -34,5 +36,5 @@ Offline, just play on your own. Test combos/actions/squad building elements. Abi
 upgrades programmed (not just simulated by the player)
 Ai computer
 board size
-animated explosions, ship death, shooting.
-little squares that move down based on phases on the actionable sidebar
+animated explosions, ship death, shooting, sounds.
+little squares that move down based on phases on the actionable sidebar.
