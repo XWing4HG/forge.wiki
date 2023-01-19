@@ -1,7 +1,7 @@
-Home
+**Home**<br>
 [page](page1)<br>
-[page](page2)
-User Stories
-Design
+[page](page2)<br>
+**User Stories**<br>
+**Design**<br>
 [Database UML](UMLD)<br>
-[Backend UML](UMLF)
+[Backend UML](UMLF)<br>
