@@ -1,7 +1,7 @@
 ## Home
 * [page](page1)
 * [page](page2)
-## User Stories
+## Concepts
 ## Design
-- [Database UML](UMLD)
-- [Backend UML](UMLF)
+* [Database UML](UMLD)
+* [Frontend UML](UMLF)
