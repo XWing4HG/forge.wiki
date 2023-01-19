@@ -1,2 +1,2 @@
-[page](page 1)
-[page](page 2)
+[page](page1)
+[page](page2)
