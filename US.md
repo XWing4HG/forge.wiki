@@ -2,16 +2,23 @@
 ## KEEP AS SIMPLE AS POSSIBLE
 Identify how deep down the rabbit hole to go? Base Combat? Bombs? Movement? Multiplayer? Cool to have personal sandbox? Move around a ship, place asteroids, roll/reroll dice? 
 
-Always available sidebar with list of options
+Always available sidebar with list of options. (phase dependent, displayed actions)
+Click on ship pulls up a small pull up with cards/actions/charges/force for that ship. Display phase specific cards or toggle for all cards.
 
-Landing page and drag and drop asteroids/ships/enemy ships. Flip switch into standard multi-phase system.
+Landing page and drag and drop asteroids/ships/enemy ships. toggle into and out of standard multi-phase system. (auto detect initiative when toggled into standard)
 
 Stage engagements - top down, drag and drop, add friendly/enemy baseplates. Actions, movement. Sandbox environment. Give the computer. Menu to select asteroid number, ships, enemy ships.
+
+Flip a switch for range rulers/requirements.
+
+keybind/undo button
+
+current events sidebar for actionable content (toggle showing everything happening or only display the currently actionable ship)
 
 ## (PLACEMENT)(ONLY HAPPENS ONCE)
 
 ## (PLANNING)
-auto generated enemy moves that can be adjusted/replaced (based off of number of enemy ships)
+auto generated enemy moves/actions that can be adjusted/replaced (based off of number of enemy ships)
 plan your moves via a grid of choices
 
 ## (SYSTEMS)
@@ -27,3 +34,5 @@ Offline, just play on your own. Test combos/actions/squad building elements. Abi
 upgrades programmed (not just simulated by the player)
 Ai computer
 board size
+animated explosions, ship death, shooting.
+little squares that move down based on phases on the actionable sidebar
