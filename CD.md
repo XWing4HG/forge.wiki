@@ -1,4 +1,4 @@
-# User Stories 
+# Client Description
 ## KEEP AS SIMPLE AS POSSIBLE
 Identify how deep down the rabbit hole to go? Base Combat? Bombs? Movement? Multiplayer? Cool to have personal sandbox? Move around a ship, place asteroids, roll/reroll dice? 
 
