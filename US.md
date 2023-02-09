@@ -1,17 +1,17 @@
 # User Stories
-## !!! VISUALS !!!
-## Header
+## Display
+### Header
 []()
-## Sidebar
+### Sidebar
 []()
-## Bottom Pull Up
+### Bottom Pull Up
 []()
-## Board
+### Board
 []()
-## !!! BACK END !!!
-## Combat
+## Logic
+### Item Selection
 []()
-## Movement
+### Combat
 []()
-## Selection
+### Movement
 []()
