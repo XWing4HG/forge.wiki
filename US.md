@@ -8,13 +8,21 @@
 ### Sidebar
 * [Display Item Selection](display-item-selection)
 * [Display Current Selection](display-current-selection)
+* [Display Sidebar Pilot Card](display-sidebar-pilot-card)
+* [Display Sidebar Upgrade Card](display-sidebar-upgrade-card)
 * [Display Sidebar Actions](display-sidebar-actions)
 * [Display Sidebar Dial](display-sidebar-dial)
 * [Display AI Settings](display-ai-settings)
 * [Display Invite Screen](display-invite-screen)
 * [Display Add/Remove Friends](display-friends)
-### Bottom Pull Up
-[]()
+### Footer
+* [Display Current Event](display-current-event)
+* [Display Toggle Footer](display-toggle-footer)
+* [Display Toggle Event/List](display-toggle-list)
+* [Display Footer Pilot Card](display-footer-pilot-card)
+* [Display Footer Upgrade Card](display-footer-upgrade-card)
+* [Display Footer Actions](display-footer-actions)
+* [Display Footer Dial](display-footer-dial)
 ### Board
 []()
 ## Logic
