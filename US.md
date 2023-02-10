@@ -47,6 +47,9 @@
 * [Highlight Current Selection](highlight-current-selection)
 
 ## Logic
+### Game Modes
+* [!Backlog! Switch Game Modes](switch-game-modes)
+
 ### Sidebar/Footer State
 * [Track Toggles](track-toggles)
 * [Adjust Current Sidebar State](adjust-current-sidebar-state)
