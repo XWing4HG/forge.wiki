@@ -19,6 +19,9 @@
 ### Board
 * [Board State](board-state)
 
+### Board Objects
+* [Board Objects](board-objects)
+
 ### Game Modes
 * [Game Modes](game-modes)
 
