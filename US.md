@@ -6,10 +6,14 @@
 * [Display Create Account](create-account)
 * [Display Logo](logo)
 * [Display Toggle Sidebar](display-toggle-sidebar)
+* [Display Toggle Footer](display-toggle-footer)
 
 ### Sidebar
+* [Display Sidebar Reset Board Button](display-sidebar-reset-board-button)
+* [Display Sidebar Undo Button](display-sidebar-undo-button)
 * [Display Item Selection](display-item-selection)
 * [Display Current Selection](display-current-selection)
+* [Display Sidebar Delete Object Button](display-sidebar-delete-object-button)
 * [Display Sidebar Pilot Card](display-sidebar-pilot-card)
 * [Display Sidebar Upgrade Card](display-sidebar-upgrade-card)
 * [Display Sidebar Actions](display-sidebar-actions)
@@ -22,9 +26,11 @@
 * [Display Add/Remove Friends](display-friends)
 
 ### Footer
+* [Display Footer Reset Board Button](display-footer-reset-board-button)
+* [Display Footer Undo Button](display-footer-undo-button)
 * [Display Current Event](display-current-event)
-* [Display Toggle Footer](display-toggle-footer)
 * [Display Toggle Event/List](display-toggle-list)
+* [Display Footer Delete Object Button](display-footer-delete-object-button)
 * [Display Footer Pilot Card](display-footer-pilot-card)
 * [Display Footer Upgrade Card](display-footer-upgrade-card)
 * [Display Footer Actions](display-footer-actions)
@@ -39,12 +45,27 @@
 * [Display Current Points](display-current-points)
 * [Display Selected Ship Moves (as nodes)](display-selected-ship-moves)
 * [Highlight Current Selection](highlight-current-selection)
-* [Auto Rule Enforcement](auto-rule-enforcement)
 
 ## Logic
+### Board State
+* [Generate Board](generate-board)
+* [Reset Board](reset-board)
+* [Add Ship to Board](add-ship-to-board)
+* [Add Asteroid to Board](add-asteroid-to-board)
+* [Add Objective to Board](add-objective-to-board)
+* [Track Ships State](track-ship-positions)
+* [Track Asteroids State](track-asteroid-positions)
+* [Track Objectives State](track-objectives-state)
+* [Auto Rule Enforcement](auto-rule-enforcement)
+
+### Board History
+* [Track Board History](track-board-history)
+
 ### Item Selection
 []()
+
 ### Combat
 []()
+
 ### Movement
 []()
