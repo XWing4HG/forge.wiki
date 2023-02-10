@@ -3,7 +3,6 @@
 *  Renders sidebar based on the state of certain backend variables (board state, currently selected object, etc.)
 
 ## Collaborates With
-* [Landing Page](landing-page)
 * [Board State](board-state)
 * [Account State](account-state)
 * [Invites](invites)
