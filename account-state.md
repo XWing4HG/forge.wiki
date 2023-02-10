@@ -4,6 +4,7 @@
 
 ## Collaborates With (Uses)
 * [Game State](game-state)
+* [Invites](invites)
 
 ## Associated User Stories
 * [Resolve Login](resolve-login)
