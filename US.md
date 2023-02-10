@@ -50,7 +50,7 @@
 ### Game Modes
 * [!Backlog! Switch Game Modes](switch-game-modes)
 
-### Sidebar/Footer State
+### User Interaction State
 * [Track Toggles](track-toggles)
 * [Adjust Current Sidebar State](adjust-current-sidebar-state)
 * [Adjust Current Footer State](adjust-current-footer-state)
