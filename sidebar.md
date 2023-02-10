@@ -4,6 +4,7 @@
 
 ## Collaborates With
 * [Board State](board-state)
+* [Game Modes](game-modes)
 * [Account State](account-state)
 * [Invites](invites)
 
