@@ -14,5 +14,6 @@
 * [Display Current Points](display-current-points)
 * [Display Selected Ship Moves (as nodes)](display-selected-ship-moves)
 * [Highlight Current Selection](highlight-current-selection)
+* [Track Board History](track-board-history)
 
 ## Additional Notes
