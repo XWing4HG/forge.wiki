@@ -1,10 +1,9 @@
 ## Home
-* [page](page1)
-* [page](page2)
-## Concepts
-* [Client Description](CD)
+* [Idea Description](CD)
+## Idea Information Organization
+* [Idea Description](CD)
 * [User Stories](US)
 * [CRC Cards](CRC)
-## Design
+## Design Organization
 * [Database UML](UMLD)
 * [Frontend UML](UMLF)
