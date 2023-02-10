@@ -11,7 +11,7 @@
 ### Sidebar
 * [Display Sidebar Reset Board Button](display-sidebar-reset-board-button)
 * [Display Sidebar Undo Button](display-sidebar-undo-button)
-* [Display Item Selection](display-item-selection)
+* [Display Object Selection](display-object-selection)
 * [Display Currently Selected Object Info](display-currently-selected-object-information)
 * [Display Sidebar Delete Object Button](display-sidebar-delete-object-button)
 * [Display Sidebar Pilot Card](display-sidebar-pilot-card)
