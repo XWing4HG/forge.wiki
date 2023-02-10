@@ -1,9 +1,8 @@
 # Actions
 ## Description
-*  Performs actions which adjust list -> board object -> ship state. Only performs the action if ship state has the action.
+*  Performs necessary actions on the board (actions being any moving part)
 
 ## Collaborates With (Uses)
-* [Board State](board-state)
 
 ## Associated User Stories
 * [Check Available Targets](check-available-targets)
