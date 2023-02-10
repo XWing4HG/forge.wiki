@@ -5,6 +5,7 @@
 * [Sign Out](sign-out)
 * [Create Account](create-account)
 * [Logo](logo)
+
 ### Sidebar
 * [Display Item Selection](display-item-selection)
 * [Display Current Selection](display-current-selection)
@@ -12,9 +13,13 @@
 * [Display Sidebar Upgrade Card](display-sidebar-upgrade-card)
 * [Display Sidebar Actions](display-sidebar-actions)
 * [Display Sidebar Dial](display-sidebar-dial)
+* [Display Toggle Range Rulers](display-toggle-range-rulers)
+* [Display Toggle Sandbox](display-toggle-sandbox)
+* [Display Toggle Auto Rule Enforcement](display-toggle-auto-rule-enforcement)
 * [Display AI Settings](display-ai-settings)
 * [Display Invite Screen](display-invite-screen)
 * [Display Add/Remove Friends](display-friends)
+
 ### Footer
 * [Display Current Event](display-current-event)
 * [Display Toggle Footer](display-toggle-footer)
@@ -23,8 +28,18 @@
 * [Display Footer Upgrade Card](display-footer-upgrade-card)
 * [Display Footer Actions](display-footer-actions)
 * [Display Footer Dial](display-footer-dial)
+
 ### Board
-[]()
+* [Display Ships](display-ships)
+* [Display Asteroids](display-asteroids)
+* [Display Range Rulers (ship to ship)](display-range-rulers-ship)
+* [Display Range Rulers (asteroids)](display-range-rulers-asteroids)
+* [Display Range Rulers (board edge)](display-range-rulers-board-edge)
+* [Display Current Points](display-current-points)
+* [Display Selected Ship Moves (as nodes)](display-selected-ship-moves)
+* [Highlight Current Selection](highlight-current-selection)
+* [Auto Rule Enforcement](auto-rule-enforcement)
+
 ## Logic
 ### Item Selection
 []()
