@@ -4,6 +4,5 @@
 
 ## Collaborates With (Uses)
 * [Header](header)
-* [Sidebar](sidebar)
 
 ## Additional Notes
