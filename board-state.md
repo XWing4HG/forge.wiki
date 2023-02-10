@@ -2,10 +2,9 @@
 ## Description
 *  Tracks the current board state and updates with user input through sidebar/footer interaction
 
-## Collaborates With
+## Collaborates With (Uses)
 * [Sidebar](sidebar)
 * [Footer](footer)
-* [Board](board)
 * [List](list)
 * [Board Objects](board-objects)
 
