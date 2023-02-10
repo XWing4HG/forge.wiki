@@ -1,6 +1,6 @@
 # Sidebar
 ## Description
-*  Renders Sidebar Based on the state of certain backend variables (board state, currently selected object, etc.)
+*  Renders sidebar based on the state of certain backend variables (board state, currently selected object, etc.)
 
 ## Collaborates With
 * [Landing Page](landing-page)
