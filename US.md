@@ -1,10 +1,11 @@
 # User Stories
 ## Display
 ### Header
-* [Login](login)
-* [Sign Out](sign-out)
-* [Create Account](create-account)
-* [Logo](logo)
+* [Display Login](login)
+* [Display Sign Out](sign-out)
+* [Display Create Account](create-account)
+* [Display Logo](logo)
+* [Display Toggle Sidebar](display-toggle-sidebar)
 
 ### Sidebar
 * [Display Item Selection](display-item-selection)
