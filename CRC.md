@@ -23,7 +23,7 @@
 * [Game Modes](game-modes)
 
 ### Lists
-* [List State](list-state)
+* [List](list)
 
 ### Ships
 * [Ship State](ship-state)
