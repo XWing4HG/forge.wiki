@@ -25,6 +25,9 @@
 ### Ships
 * [Ship State](ship-state)
 
+### Actions
+* [Actions](actions)
+
 ### Accounts
 * [Account State](account-state)
 
