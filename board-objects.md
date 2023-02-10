@@ -4,6 +4,7 @@
 
 ## Collaborates With (Uses)
 * [Board State](board-state)
+* [Ship State](ship-state)
 
 ## Associated User Stories
 * [Store Available Board Objects](store-available-board-objects)
