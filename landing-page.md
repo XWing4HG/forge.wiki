@@ -5,7 +5,5 @@
 ## Collaborates With
 * [Header](header)
 * [Sidebar](sidebar)
-* [Footer](footer)
-* [Board](board)
 
 ## Additional Notes
