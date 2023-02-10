@@ -16,6 +16,9 @@
 * [Board](board)
 
 ## Logic
+### Sidebar/Footer State
+* [user interaction state](user-interaction-state)
+
 ### Board
 * [Board State](board-state)
 
