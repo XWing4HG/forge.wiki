@@ -19,6 +19,9 @@
 ### Board
 * [Board State](board-state)
 
+### Game Modes
+* [Game Modes](game-modes)
+
 ### Lists
 * [List State](list-state)
 
