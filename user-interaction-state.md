@@ -1,9 +1,7 @@
 # User Interaction State
 ## Description
 *  Tracks what should be displayed on the sidebar and footer based on user interaction, current board state, and turn order if applicable.
-## Collaborates With
-* [Sidebar](sidebar)
-* [Footer](footer)
+## Collaborates With (Uses)
 
 ## Associated User Stories
 * [Track Toggles](track-toggles)
