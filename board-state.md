@@ -12,10 +12,10 @@
 ## Associated User Stories
 * [Generate Board](generate-board)
 * [Reset Board](reset-board)
-* [Track Board History](track-board-history)
 * [Add Ship to Board](add-ship-to-board)
 * [Add Asteroid to Board](add-asteroid-to-board)
 * [Add Objective to Board](add-objective-to-board)
+* [Track Board History](track-board-history)
 * [Track Ships State](track-ship-positions)
 * [Track Asteroids State](track-asteroid-positions)
 * [Track Objectives State](track-objectives-state)
