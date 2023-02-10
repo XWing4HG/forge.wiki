@@ -4,6 +4,9 @@
 
 ## Collaborates With
 * [Landing Page](landing-page)
+* [Board State](board-state)
+* [Account State](account-state)
+* [Invites](invites)
 
 ## Associated User Stories
 * [Display Sidebar Reset Board Button](display-sidebar-reset-board-button)
