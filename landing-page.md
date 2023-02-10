@@ -4,5 +4,6 @@
 
 ## Collaborates With (Uses)
 * [Header](header)
+* [Board](board)
 
 ## Additional Notes
