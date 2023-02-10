@@ -2,7 +2,7 @@
 ## Description
 *  Renders footer based on the state of certain backend variables (board state, currently selected object, etc.)
 
-## Collaborates With
+## Collaborates With (Uses)
 * [Board State](board-state)
 
 ## Associated User Stories
