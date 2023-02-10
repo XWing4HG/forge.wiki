@@ -19,6 +19,9 @@
 ### Board
 * [Board State](board-state)
 
+### Lists
+* [List State](list-state)
+
 ### Ships
 * [Ship State](ship-state)
 
