@@ -7,6 +7,7 @@
 * [Footer](footer)
 * [List](list)
 * [Board Objects](board-objects)
+# [Actions](actions)
 
 ## Associated User Stories
 * [Generate Board](generate-board)
