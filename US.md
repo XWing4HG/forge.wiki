@@ -19,7 +19,7 @@
 * [Display Sidebar Actions](display-sidebar-actions)
 * [Display Sidebar Dial](display-sidebar-dial)
 * [Display Toggle Range Rulers](display-toggle-range-rulers)
-* [Display Toggle Sandbox](display-toggle-sandbox)
+* [Display Toggle Sandbox Mode](display-toggle-sandbox-mode)
 * [Display Toggle Auto Rule Enforcement](display-toggle-auto-rule-enforcement)
 * [Display AI Settings](display-ai-settings)
 * [Display Invite Screen](display-invite-screen)
