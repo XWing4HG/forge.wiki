@@ -12,7 +12,7 @@
 * [Display Sidebar Reset Board Button](display-sidebar-reset-board-button)
 * [Display Sidebar Undo Button](display-sidebar-undo-button)
 * [Display Item Selection](display-item-selection)
-* [Display Current Selection](display-current-selection)
+* [Display Currently Selected Object Info](display-currently-selected-object-information)
 * [Display Sidebar Delete Object Button](display-sidebar-delete-object-button)
 * [Display Sidebar Pilot Card](display-sidebar-pilot-card)
 * [Display Sidebar Upgrade Card](display-sidebar-upgrade-card)
@@ -56,13 +56,15 @@
 * [Track Ships State](track-ship-positions)
 * [Track Asteroids State](track-asteroid-positions)
 * [Track Objectives State](track-objectives-state)
+* [Track Currently Selected Object](track-currently-selected-object)
 * [Auto Rule Enforcement](auto-rule-enforcement)
 
 ### Board History
 * [Track Board History](track-board-history)
 
-### Item Selection
-[]()
+### Board Object Selection
+* [Store Available Board Objects](store-available-board-objects)
+* [!Backlog! Create New Board Object](create-new-board-object)
 
 ### Combat
 []()
