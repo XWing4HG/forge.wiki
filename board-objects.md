@@ -2,7 +2,7 @@
 ## Description
 *  Tracks various different board objects (board objects being ships, asteroids, objectives, bombs, etc.)
 
-## Collaborates With
+## Collaborates With (Uses)
 * [Board State](board-state)
 
 ## Associated User Stories
