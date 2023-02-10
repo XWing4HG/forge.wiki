@@ -5,6 +5,7 @@
 ## Collaborates With (Uses)
 * [Sidebar](sidebar)
 * [Footer](footer)
+* [Account State](account-state)
 
 ## Associated User Stories
 * [Display Login](display-login)
