@@ -3,6 +3,7 @@
 *  Tracks all account information, including id, friends list, password, email?, game history
 
 ## Collaborates With (Uses)
+* [Game State](game-state)
 
 ## Associated User Stories
 * [Resolve Login](resolve-login)
