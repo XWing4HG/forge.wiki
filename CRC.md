@@ -32,4 +32,4 @@
 * [Account State](account-state)
 
 ### Invites
-* [Friends State](friends-state)
+* [Invites](invites)
