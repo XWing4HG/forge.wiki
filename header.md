@@ -2,8 +2,7 @@
 ## Description
 *  Renders Header Based on the state of certain backend variables (login/account/invites/etc)
 
-## Collaborates With
-* [Landing Page](landing-page)
+## Collaborates With (Uses)
 * [Sidebar](sidebar)
 * [Footer](footer)
 
