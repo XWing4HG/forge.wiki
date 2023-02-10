@@ -57,6 +57,8 @@
 * [Track Asteroids State](track-asteroid-positions)
 * [Track Objectives State](track-objectives-state)
 * [Track Currently Selected Object](track-currently-selected-object)
+* [Track Lists](track-lists)
+* [Track Initiative and Phase Order](track-initiative-and-phase-order)
 * [Auto Rule Enforcement](auto-rule-enforcement)
 
 ### Board History
@@ -67,7 +69,13 @@
 * [!Backlog! Create New Board Object](create-new-board-object)
 
 ### Combat
-[]()
+* [Check Available Targets](check-available-targets)
+* [Roll Dice](roll-dice)
+* [Modify Dice](modify-dice)
 
 ### Movement
-[]()
+* [Generate Possible Moves](generate-possible-moves)
+* [Move Ship](move-ship)
+* [Resolve Movement Onto Asteroid](resolve-movement-onto-asteroid)
+* [Resolve Bump](resolve-bump)
+* [Resolve Action](resolve-action)
