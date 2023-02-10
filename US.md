@@ -1,10 +1,10 @@
 # User Stories
 ## Display
 ### Header
-* [Display Login](login)
-* [Display Sign Out](sign-out)
-* [Display Create Account](create-account)
-* [Display Logo](logo)
+* [Display Login](display-login)
+* [Display Sign Out](display-sign-out)
+* [Display Create Account](display-create-account)
+* [Display Logo](display-logo)
 * [Display Toggle Sidebar](display-toggle-sidebar)
 * [Display Toggle Footer](display-toggle-footer)
 
@@ -47,6 +47,11 @@
 * [Highlight Current Selection](highlight-current-selection)
 
 ## Logic
+### Sidebar/Footer State
+* [Track Toggles](track-toggles)
+* [Adjust Current Sidebar State](adjust-current-sidebar-state)
+* [Adjust Current Footer State](adjust-current-footer-state)
+
 ### Board State
 * [Generate Board](generate-board)
 * [Reset Board](reset-board)
@@ -79,3 +84,10 @@
 * [Resolve Movement Onto Asteroid](resolve-movement-onto-asteroid)
 * [Resolve Bump](resolve-bump)
 * [Resolve Action](resolve-action)
+
+### Accounts/Invites
+* [Resolve Login](resolve-login)
+* [Resolve Account Creation](resolve-account-creation)
+* [Resolve Sign Out](resolve-sign-out)
+* [Resolve Friend Request](resolve-friend-request)
+* [Resolve Game Invite](resolve-game-invite)
