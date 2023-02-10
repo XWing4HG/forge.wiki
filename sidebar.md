@@ -3,6 +3,7 @@
 *  Renders sidebar based on the state of certain backend variables (board state, currently selected object, etc.)
 
 ## Collaborates With
+* [User Interaction State](user-interaction-state)
 * [Board State](board-state)
 * [Board Objects](board-objects)
 * [Game Modes](game-modes)
