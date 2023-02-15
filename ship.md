@@ -1,4 +1,4 @@
-# Ship State
+# Ship
 ## Description
 *  Tracks all stats relating to the current ship (overarching ship archetype). Initiative, Hull, Shields, Att, Def, Ship Ability, Points, Pilots, Upgrades, Damage Cards (faceup/facedown), Dial
 
