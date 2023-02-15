@@ -1,4 +1,4 @@
-# List
+# squadron
 ## Description
 *  Creates a list of board objects and based on the account associated or entered name and passes them along to board state. Additionally updates based on board state.
 
