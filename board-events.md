@@ -1,4 +1,4 @@
-# Actions
+# Board Events
 ## Description
 *  Performs necessary actions on the board (actions being any moving part)
 
