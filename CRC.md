@@ -11,7 +11,7 @@
 * [Board State](board-state)
 * [Board Objects](board-objects)
 * [Game Modes](game-modes)
-* [List](list)
+* [squadron](squadron)
 * [Ship](ship)
 * [Board Events](board-events)
 * [Account State](account-state)
