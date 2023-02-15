@@ -13,6 +13,6 @@
 * [Game Modes](game-modes)
 * [List](list)
 * [Ship](ship)
-* [BoardEvents](board-events)
+* [Board Events](board-events)
 * [Account State](account-state)
 * [Invites](invites)
