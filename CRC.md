@@ -12,7 +12,7 @@
 * [Board Objects](board-objects)
 * [Game Modes](game-modes)
 * [List](list)
-* [Ship State](ship-state)
+* [Ship](ship)
 * [Actions](actions)
 * [Account State](account-state)
 * [Invites](invites)
