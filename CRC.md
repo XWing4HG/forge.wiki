@@ -9,7 +9,7 @@
 ## Logic
 * [User Interaction State](user-interaction-state)
 * [Board State](board-state)
-* [Board Objects](board-objects)
+* [Board Object](board-object)
 * [Game Modes](game-modes)
 * [Squadron](squadron)
 * [Ship](ship)
